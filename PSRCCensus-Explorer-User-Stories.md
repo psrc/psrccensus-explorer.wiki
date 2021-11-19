@@ -12,3 +12,7 @@ As a [type of user or persona], I want [an action or app feature] so that [a ben
 2. As a planner writing an RTP section on Special Needs, I want to summarize the latest data for the four-counties about people with disabilities.
 
 3. As a travel modeler validating travel model results, I would like to get summaries of commute mode share for a given year by the finest geography available.
+
+4. As a data applications team member developing the equity dashboard, I want to calculate 4-county region estimates,  then summing to get the totals and dividing to get the regional proportions.
+
+5.
