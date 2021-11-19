@@ -8,3 +8,5 @@ We can split our User Story into three elements:
 As a [type of user or persona], I want [an action or app feature] so that [a benefit or value of the said feature]
 
 1. As a data scientist learning about people of different races in our region, I want a variety of data summaries about people of a given race presented to me so that I can mine the data for useful information.
+
+2. As a planner writing an RTP section on Special Needs, I want to summarize the latest data for the four-counties about people with disabilities.
