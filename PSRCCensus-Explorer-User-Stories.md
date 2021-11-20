@@ -18,3 +18,5 @@ As a [type of user or persona], I want [an action or app feature] so that [a ben
 5.As a data applications team member developing the equity dashboard, I want to compute MOES quickly.
 
 6. As a data applications team member developing the equity dashboard, I want to calculate average the median income and other aggregated numbers across the region.
+
+7. As a GIS expert, I want to make an ArcGIS map of data by tract.
