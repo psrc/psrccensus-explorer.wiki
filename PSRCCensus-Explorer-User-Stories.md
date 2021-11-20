@@ -15,4 +15,6 @@ As a [type of user or persona], I want [an action or app feature] so that [a ben
 
 4. As a data applications team member developing the equity dashboard, I want to calculate 4-county region estimates,  then summing to get the totals and dividing to get the regional proportions.
 
-5.
+5.As a data applications team member developing the equity dashboard, I want to compute MOES quickly.
+
+6. As a data applications team member developing the equity dashboard, I want to calculate average the median income and other aggregated numbers across the region.
